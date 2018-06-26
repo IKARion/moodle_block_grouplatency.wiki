@@ -40,11 +40,13 @@ JSON-Example:
     {
       "groupid": "2qe",
       "postid": "p0e",
+      "tutorstageid": "1"
       "tutortextid": "1"
     },
     {
       "groupid": "2qe",
       "postid": "lm4",
+      "tutorstageid": "2"
       "tutortextid": "2"
     }
   ],
