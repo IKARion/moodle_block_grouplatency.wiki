@@ -1,7 +1,7 @@
 ### Getting group latency information
 _**Example of request**_
 ```sh
-GET http://cosa-app.fh-luebeck.de:50101/ HTTP/1.1
+GET http://[host]:[port]/ HTTP/1.1
 Content-Type: application/json
 Authorization: Token XXX
 ```
