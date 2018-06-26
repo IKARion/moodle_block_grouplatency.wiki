@@ -11,7 +11,12 @@ Authorization: Token XXX
 | courseid | + | AN..* | Pseudonymized moodle course ID |
 | tutorlvl | + | N..10 | Selected tutor level |
 ```sh
-JSON-Example: {"userid":"2qe","courseid":"p0e","tutorlvl":"3"} 
+JSON-Example:
+{
+  "userid": "2qe",
+  "courseid": "p0e",
+  "tutorlvl": "3"
+}
 ```
 
 _**Example of success response**_
@@ -29,7 +34,24 @@ Content-Type: application/json
 | | | | |
 | tutortext[n] | + | AN..* | Tutor text |
 ```sh
-JSON-Example: {"data":
-[{"groupid":"2qe","postid":"p0e","tutortextid":"1"}, {"groupid":"2qe","postid":"lm4","tutortextid":"1"}],
-"tutortext": {"1": "low", "2": "middle", "3": "hard"}}
+JSON-Example:
+{
+  "data": [
+    {
+      "groupid": "2qe",
+      "postid": "p0e",
+      "tutortextid": "1"
+    },
+    {
+      "groupid": "2qe",
+      "postid": "lm4",
+      "tutortextid": "2"
+    }
+  ],
+  "tutortext": {
+    "1": "low",
+    "2": "middle",
+    "3": "hard"
+  }
+}
 ```
